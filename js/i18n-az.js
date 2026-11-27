@@ -277,7 +277,7 @@ window.I18N.az = {
     "faq.a7":"Xeyr. Karqo — bağlamanın çatdırılmasıdır, alıcı adətən fiziki şəxs olur və sizin şirkət adına idxal bəyannaməsi yaranmır. Biz rəsmi idxalla işləyirik: yükün alıcısı sizin şirkətinizdir, bəyannaməni Dövlət Gömrük Komitəsinin reyestrindəki gömrük təmsilçisi sizin adınıza verir, ƏDV və rüsum sənədləri sizdə qalır. Ona görə minimal partiya bir bağlama deyil.",
     /* FAQ — birinci sualın dəhliz variantları (RU/KZ lendinqləri) */
     "faq.q1ru":"Rusiyadan Azərbaycana yük neçə gün çəkir?",
-    "faq.a1ru":"Bu dəhliz Çin marşrutundan qısadır: yük Rusiyadan avtomobil və ya dəmir yolu ilə gəlir, Xəzər bərəsi burada yoxdur. Müddətə üç şey təsir edir: yükün Rusiyada toplanma nöqtəsi, Samur/Yalama keçidindəki növbə və gömrük rəsmiləşdirilməsi. Hamı üçün bir rəqəm demirik — yükləmə nöqtəsi, həcm və çəki məlum olandan sonra hesablama veririk; müqavilədə yola salma tarixi və çatma pəncərəsi sabitlənir.",
+    "faq.a1ru":"Bu dəhliz Çin marşrutundan qısadır: yük Rusiyadan avtomobil və ya dəmir yolu ilə gəlir, Xəzər bərəsi burada yoxdur. Müddətə üç şey təsir edir: yükün Rusiyada toplanma nöqtəsi, sərhəd keçid məntəqələrindəki növbə və gömrük rəsmiləşdirilməsi. Hamı üçün bir rəqəm demirik — yükləmə nöqtəsi, həcm və çəki məlum olandan sonra hesablama veririk; müqavilədə yola salma tarixi və çatma pəncərəsi sabitlənir.",
     "faq.q1kz":"Qazaxıstandan Azərbaycana yük neçə gün çəkir?",
     "faq.a1kz":"Qazaxıstan marşrutu Xəzərdən keçir: dəmir yolu və ya avtomobil Aktau/Kuryk limanına qədər, sonra bərə ilə Ələt limanına. Müddəti müəyyən edən əsas amil məhz bərədir — reyslər həftədə 2–4 dəfədir, keçid 18–24 saat çəkir, növbə isə mövsümə görə uzanır. Ona görə müqavilədə yola salma tarixini sabitləyir, çatmanı pəncərə ilə göstəririk; bərədə gecikmə olarsa, həmin gün xəbər veririk.",
     /* services — transport modes */
@@ -331,7 +331,8 @@ window.I18N.az = {
     "lp.ru2.pr.s4d":"İdxal bəyannaməsini Dövlət Gömrük Komitəsinin reyestrindəki gömrük təmsilçisi verir və o, sizin şirkət adına rəsmiləşdirilir — sənədlərin tam paketi sizdə qalır. Rüsum, ƏDV və yığımların yekun məbləğini kod və gömrük dəyəri üzrə gömrük orqanı müəyyən edir; göndərişdən əvvəlki hesablamamız təxminidir. Sonra yük Bakıdakı və ya bölgədəki anbarınıza çatdırılır.",
     "lp.ru2.df.t":"Bu dəhliz Çin marşrutundan nə ilə fərqlənir",
     "lp.ru2.df.1t":"Qısa plec və quru sərhəd",
-    "lp.ru2.df.1d":"Yük quru ilə gedir və sərhədi Samur/Yalama keçidində keçir — Çin marşrutlarında müddəti müəyyən edən Xəzər bərəsi burada yoxdur. Halqa nə qədər azdırsa, planın poza biləcəyi nöqtə də bir o qədər azdır.",
+    "lp.ru2.df.1d":"Yük quru ilə gedir və sərhədi avtomobil və ya dəmir yolu keçid məntəqəsində keçir — Çin marşrutlarında müddəti müəyyən edən Xəzər bərəsi burada yoxdur. Halqa nə qədər azdırsa, planın poza biləcəyi nöqtə də bir o qədər azdır.",
+    "lp.ru2.f1d":"Avtomobil (tam və ya qismən yükləmə) və dəmir yolu — yükünüz üçün ən sərfəli variant.",
     "lp.ru2.df.2t":"Kiçik partiyaları tez-tez göndərmək imkanı",
     "lp.ru2.df.2d":"Qısa plec satınalma sxemini dəyişir: mövsümdə bir dəfə böyük yığım əvəzinə daha tez-tez və kiçik həcmlərlə gətirmək, anbarı isə nazik saxlamaq olar. Ona görə yalnız tam maşınla deyil, yığma yüklə də işləyirik.",
     "lp.ru2.df.3t":"Yükü qəbul etməzdən əvvəl məhdudiyyət yoxlaması",

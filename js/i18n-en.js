@@ -264,7 +264,7 @@ window.I18N.en = {
     "faq.a7":"No. Cargo delivery means parcels: the recipient is usually a private individual, and no import declaration in your company's name is created. We work with official imports: the consignee is your company, the declaration is filed in your name by a customs representative from the State Customs Committee register, and the VAT and duty documents stay with you. That is why our smallest consignment is not a single parcel.",
     /* FAQ — corridor-specific first question (RU/KZ landings) */
     "faq.q1ru":"How many days does cargo take from Russia to Azerbaijan?",
-    "faq.a1ru":"This corridor is shorter than the Chinese one: cargo moves by road or rail and there is no Caspian ferry. Three things drive the time: the pickup point in Russia, the queue at the Samur / Yalama crossing and customs clearance. We do not quote one number for everyone — we issue a calculation once the pickup point, volume and weight are known; the contract fixes the departure date and an arrival window.",
+    "faq.a1ru":"This corridor is shorter than the Chinese one: cargo moves by road or rail and there is no Caspian ferry. Three things drive the time: the pickup point in Russia, queues at the border crossings and customs clearance. We do not quote one number for everyone — we issue a calculation once the pickup point, volume and weight are known; the contract fixes the departure date and an arrival window.",
     "faq.q1kz":"How many days does cargo take from Kazakhstan to Azerbaijan?",
     "faq.a1kz":"The Kazakh route crosses the Caspian: rail or road to Aktau / Kuryk, then a ferry to the port of Alat. The ferry is what drives the time: 2–4 sailings a week, an 18–24 hour crossing, and a queue that stretches with the season. So the contract fixes the departure date and gives arrival as a window; if the ferry does hold us up, we tell you the same day.",
     /* services — transport modes */
@@ -318,7 +318,8 @@ window.I18N.en = {
     "lp.ru2.pr.s4d":"The import declaration is filed by a customs representative listed in the State Customs Committee register and is issued in your company's name — the full set of documents stays with you. The final amount of duty, VAT and fees is set by the customs authority based on the code and the customs value; our pre-shipment calculation is an estimate. From there the cargo goes to your warehouse in Baku or in the regions.",
     "lp.ru2.df.t":"How this corridor differs from the China route",
     "lp.ru2.df.1t":"A short leg and a land border",
-    "lp.ru2.df.1d":"The cargo travels overland and crosses the border at the Samur/Yalama checkpoint — there is no Caspian ferry here, the very link that dictates transit time on the China routes. Fewer links mean fewer points where the plan can break.",
+    "lp.ru2.df.1d":"The cargo travels overland and crosses the border at a road or rail checkpoint — there is no Caspian ferry here, the very link that dictates transit time on the China routes. Fewer links mean fewer points where the plan can break.",
+    "lp.ru2.f1d":"Road (full or part load) and rail — the most cost-effective option for your cargo.",
     "lp.ru2.df.2t":"The option to ship more often and in smaller lots",
     "lp.ru2.df.2d":"A short leg changes the buying pattern itself: instead of one big seasonal intake you can ship more often in smaller lots and keep less stock. That is why we work with groupage, not only with full trucks.",
     "lp.ru2.df.3t":"Restriction check before we accept the cargo",
